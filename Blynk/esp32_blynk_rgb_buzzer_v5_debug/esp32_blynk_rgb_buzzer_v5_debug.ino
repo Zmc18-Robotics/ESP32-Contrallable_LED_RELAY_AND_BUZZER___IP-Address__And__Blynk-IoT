@@ -6,7 +6,7 @@
  * - LED Hijau (G) = GPIO 2
  * - LED Biru  (B) = GPIO 13
  * - Buzzer Pasif  = GPIO 5
- * - Relay 5V      = GPIO 14  ← KABEL DI GPIO 14, bukan 12!
+ * - Relay 5V      = GPIO 27
  *
  * Blynk Virtual Pins:
  * - V0 = Switch LED Merah
