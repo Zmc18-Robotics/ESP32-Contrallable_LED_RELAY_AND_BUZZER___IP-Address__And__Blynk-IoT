@@ -44,7 +44,7 @@ char pass[] = "PASSWORD_WIFI_KAMU";
 #define PIN_LED_G   2
 #define PIN_LED_B   13
 #define PIN_BUZZER  5
-#define PIN_RELAY   14   // GPIO 14 — aman untuk boot
+#define PIN_RELAY   27   
 
 #define BUZZER_FREQ  2000   // Hz
 
