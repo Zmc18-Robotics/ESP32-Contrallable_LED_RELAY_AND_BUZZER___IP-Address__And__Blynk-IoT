@@ -22,8 +22,8 @@
 // ================================================================
 // KONFIGURASI WIFI — GANTI DI SINI
 // ================================================================
-char ssid[] = "Absolute Solver";
-char pass[] = "CynIsMyWife18";
+char ssid[] = "NAMA_WIFI_KAMU";
+char pass[] = "PASSWORD_WIFI_KAMU";
 
 // ================================================================
 // PIN CONFIG
